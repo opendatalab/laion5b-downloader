@@ -80,9 +80,9 @@
     store_error_dir = "./error_task/"
 ---
 ### Download time statistics
-> The amount of laion5b media data is 5.8 billion. Using 64 cores 128GB bandwidth 750MB to download 5.1 billion + media data, whose volume is 340TB, the download time is 25 days
+> The amount of laion5b media data is 5.8 billion. Using 64 cores 128GB bandwidth 750Mbps to download 5.1 billion + media data, whose volume is 340TB, the download time is 25 days
 > 
-> Only 32 CPUs are basically used, each occupying about 80%. The memory 128GB takes up about 90GB. The bandwidth occupies 750GB and the download speed reaches 90 + MB per second. 50 processes and 32 threads.
+> Only 32 CPUs are basically used, each occupying about 80%. The memory 128GB takes up about 90GB. The bandwidth occupies 750Mbps and the download speed reaches 90 + MB per second. 50 processes and 32 threads.
 > 
 > It is recommended to use the server resource configuration reasonably, so that the cup, memory and bandwidth can be fully occupied under the operation of the program, and the download speed can be faster.
 >
